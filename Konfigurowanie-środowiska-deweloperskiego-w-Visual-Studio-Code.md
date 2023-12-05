@@ -11,6 +11,7 @@ Zanim przejdziemy do działań bezpośrednio w programie musimy pobrać Java Dev
 * [Microsoft Build of OpenJDK](https://www.microsoft.com/openjdk)
 * [Red Hat build of OpenJDK](https://developers.redhat.com/products/openjdk/download)
 * [SapMachine](https://sapmachine.io/)
+
 Następnie możemy przystąpić do konfiguracji w aplikacji
 
 ## Instalacja rozszerzeń
