@@ -40,4 +40,7 @@ Jeżeli wszystko pomyślnie przeszło struktura projektu powinna wyglądać tak:
 
 ![java-end](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/45a0753f-2a83-4aa5-84ae-362568c117ea)
 
-Teraz możesz swobodnie pracować w języku java w Visual Studio Code
+Teraz możesz swobodnie pracować w języku java w Visual Studio Code.
+
+# Konfiguracja środowiska dla języka C/C++
+Podobnie jak w poprzednim języku wymagane są działania poza aplikacją. Musimy pobrać interpreter pythona, który dostępny jest na [oficjalnej stronie pythona](https://www.python.org/downloads/).
