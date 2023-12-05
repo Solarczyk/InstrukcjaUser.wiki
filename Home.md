@@ -37,5 +37,7 @@ Po wykonaniu powyższych kroków możemy założyć nowy projekt. Aby to zrobić
 
 Nastepnie zaznaczamy opcję jedną z podanych opcji. W przypadku tego tutorialu będzie to opcja **No Build Tools**. Po wybraniu tej opcji wyświetli się okienko wyboru lokalizacji projektu. Jeżeli nie wybierzemy żadnego folderu, VSCode poprosi nas o wpisanie nazwy projektu w pasku, którego używaliśmy wcześniej.
 Jeżeli wszystko pomyślnie przeszło struktura projektu powinna wyglądać tak:
+
 ![java-end](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/45a0753f-2a83-4aa5-84ae-362568c117ea)
+
 Teraz możesz swobodnie pracować w języku java w Visual Studio Code
