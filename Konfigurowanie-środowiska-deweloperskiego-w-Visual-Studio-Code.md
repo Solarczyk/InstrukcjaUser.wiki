@@ -59,7 +59,7 @@ Gdy strona wtyczki będzie wyglądać tak, to proces instalacji przebiegł pomy�
 ![py-done](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/aad3cbc9-ca2a-4aad-81ff-6c92622194b1)
 
 ## Tworzenie nowego projektu
-Po wykonaniu powyższych kroków możemy założyć nowy folder, w którym znajdować będzie się nasz projekt. Następnie założymy nowe środowisko. Aby to zrobić należy wpisać w pasku wyszukiwania frazę `>python', a następnie wybrać opcję __Python: Create environment__
+Po wykonaniu powyższych kroków możemy założyć nowy folder, w którym znajdować będzie się nasz projekt. Następnie założymy nowe środowisko. Aby to zrobić należy wpisać w pasku wyszukiwania frazę `>python`, a następnie wybrać opcję __Python: Create environment__
 ![py-env](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/b99cec38-563f-45c9-9249-3e6cc0a10e1f)
 
 Wybieramy opcję **Venv**, a następnie naszą wersję interpretera Python.
