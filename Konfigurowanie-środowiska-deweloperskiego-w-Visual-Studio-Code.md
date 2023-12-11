@@ -19,7 +19,7 @@ Aby język działał w programie VSCode potrzebne nam będą odpowiednie rozszer
 1. **Wejść do menu rozszerzeń w aplikacji**
 ![ext-menu](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/da6292f9-c0f1-4955-af8a-0c6deecb4936)
 
-2. **Wybierz wtyczkę i zainstaluj ją**
+2. **Wybrać wtyczkę i zainstalować ją**
 (Wybierając wtyczkę upewnij się, że pochodzi ona od firmy Microsoft)
 ![ext-dwn](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/2ea85dd5-eb2d-41f1-907b-015801eebaca)
 
@@ -27,10 +27,10 @@ Gdy strona wtyczki będzie wyglądać tak, to proces instalacji przebiegł pomy�
 ![ext-done](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/83ca6ed5-2a6c-4d7e-9480-e69f1c347f5f)
 
 ## Tworzenie nowego projektu
-Po wykonaniu powyższych kroków możemy założyć nowy projekt. Aby to zrobić wpisz w pasku wyszukiwania `>java`, a następnie kliknij w _create java project_
+Po wykonaniu powyższych kroków możemy założyć nowy projekt. Aby to zrobić, wpisz w pasku wyszukiwania `>java`, a następnie kliknij w _create java project_
 ![java_proj](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/ef5f7d15-669d-4e07-81df-4c971a4bbf99)
 
-Nastepnie zaznaczamy opcję jedną z podanych opcji. W przypadku tego tutorialu będzie to opcja **No Build Tools**. Po wybraniu tej opcji wyświetli się okienko wyboru lokalizacji projektu. Jeżeli nie wybierzemy żadnego folderu, VSCode poprosi nas o wpisanie nazwy projektu w pasku, którego używaliśmy wcześniej.
+Nastepnie zaznaczamy jedną z podanych opcji. W przypadku tego tutorialu będzie to opcja **No Build Tools**. Po wybraniu tej opcji wyświetli się okienko wyboru lokalizacji projektu. Jeżeli nie wybierzemy żadnego folderu, VSCode poprosi nas o wpisanie nazwy projektu w pasku, którego używaliśmy wcześniej.
 Jeżeli wszystko pomyślnie przeszło struktura projektu powinna wyglądać tak:
 
 ![java-end](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/45a0753f-2a83-4aa5-84ae-362568c117ea)
