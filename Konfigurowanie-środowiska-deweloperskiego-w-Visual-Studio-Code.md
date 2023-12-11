@@ -1,5 +1,3 @@
-Ta dokumentacja prezentuje jak skonfigurować program Visual Studio Code do pracy w wybranych językach programowania. Prezentowany będzie tutorial dla języka **Java** oraz **Python**. Tutorial zakłada, że użytkownik posiada już program _Visual Studio Code_ zainstalowany na swojej maszynie.
-
 
 # Konfiguracja środowiska dla języka Java
 Zanim przejdziemy do działań bezpośrednio w programie musimy pobrać Java Development Kit (JDK). Jest to oprogramowanie udostępniające środowisko niezbędne do pracy w tym języku. Poniżej podane zostały polecane przez twórców VSCode źródła, z którym możemy pobrać JDK:
