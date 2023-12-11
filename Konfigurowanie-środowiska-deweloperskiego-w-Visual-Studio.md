@@ -79,7 +79,6 @@ Aby język C# działał poprawnie w aplikacji Visual Studio Code, potrzebne nam 
 
 1. **Wejść do menu rozszerzeń w aplikacji**
 ![ext-menu](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/c782476d-04aa-43d1-8bc7-06f5b5745cc4)
-ikacji**
 
 2. **Wybrać wtyczkę i zainstalować ją**
 (Wybierając wtyczkę upewnij się, że pochodzi ona od firmy Microsoft)
@@ -94,6 +93,15 @@ Aby to zrobić należy wpisać w pasku wyszukiwania frazę `>NET`, a następnie 
 ![csharp-proj](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/352a42a9-c3f7-4703-9f29-45c73579b508)
 
 
+Następnie wyskoczy nam wiele szablonów projektów. W tym przypadku wybierzemy **Console App**
+![csharp-choose](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/a06d0602-3437-402e-81e0-9b12a5806d0c)
+
+Wybieramy nazwę dla naszego projektu oraz folder (domyślny otwarty w VSCode, lub dowolny wybrany przez nas folder). W tym momencie zostanie utworzony dla nas szablon projektu z prostą aplikacją _Hello World!_. Aby uruchomić nasz kod naciskamy klawisz `F5` i wybieramy opcję z `C#`. Naciśniecię tego przycisku ponownie spowoduje ponowne uruchomienie naszego kodu.
+
+Tak wygląda gotowy projekt po uruchomieniu
+![csharp-results](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/05fc56ce-aedc-4e90-99cd-171c30ccbf10)
+
+Teraz możesz swobodnie pracować w języku C# w Visual Studio Code.
 
 # Autor
 **Krzysztof Solarczyk 4tp**
