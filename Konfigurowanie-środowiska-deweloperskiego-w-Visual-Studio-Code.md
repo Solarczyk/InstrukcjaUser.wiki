@@ -1,1 +1,0 @@
-Ta dokumentacja prezentuje jak skonfigurować program Visual Studio Code do pracy w wybranych językach programowania. Prezentowany będzie tutorial dla języka **Java** oraz **Python**. Tutorial zakłada, że użytkownik posiada już program _Visual Studio Code_ zainstalowany na swojej maszynie.
