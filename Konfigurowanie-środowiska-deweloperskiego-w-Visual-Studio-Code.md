@@ -40,7 +40,7 @@ Teraz możesz swobodnie pracować w języku java w Visual Studio Code.
 # Konfiguracja środowiska dla języka Python
 Podobnie jak w poprzednim języku wymagane są działania poza aplikacją. Musimy pobrać interpreter pythona, który dostępny jest na [oficjalnej stronie pythona](https://www.python.org/downloads/).
 
-Po instalacji należy możemy upewnić się o pomyślności instalacji wpisując w wierszu poleceń komendę `py -3 --version`
+Po instalacji możemy upewnić się o pomyślności instalacji wpisując w wierszu poleceń komendę `py -3 --version`
 ![py-cmd](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/b201ad9e-b423-4c6a-ae60-3db5fb6d48e9)
 Teraz możemy przejść do VSCode by kontynuować konfigurację
 
@@ -51,7 +51,7 @@ Aby python poprawnie działał w aplikacji Visual Studio Code potrzebne nam będ
 ![ext-menu](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/c782476d-04aa-43d1-8bc7-06f5b5745cc4)
 ikacji**
 
-2. **Wybierz wtyczkę i zainstalują ją**
+2. **Wybrać wtyczkę i zainstalować ją**
 (Wybierając wtyczkę upewnij się, że pochodzi ona od firmy Microsoft)
 ![py-ext](https://github.com/Solarczyk/InstrukcjaUser/assets/100097010/dfdee144-dc06-4423-bea7-3e7636d2f236)
 
